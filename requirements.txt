@@ -6,4 +6,4 @@ p115fuse==0.0.3.2
 p115ftp==0.0.5.1
 p115wsgidav==0.0.4
 p115open302==0.0.5.4
-p115servedb==0.0.6.1
+p115servedb==0.0.8
